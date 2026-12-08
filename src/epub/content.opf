@@ -32,12 +32,12 @@
 		<meta property="file-as" refines="#title">Vampire, The</meta>
 		<meta property="dcterms:alternative" refines="#title">The Vampyre</meta>
 		<dc:subject id="subject-1">Horror tales</dc:subject>
-		<dc:subject id="subject-2">Gothic fiction</dc:subject>
-		<dc:subject id="subject-3">Vampires--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85062084</meta>
+		<dc:subject id="subject-2">Gothic fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">Unknown</meta>
+		<dc:subject id="subject-3">Vampires--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008113166</meta>
 		<meta property="schema:genre">Horror</meta>
